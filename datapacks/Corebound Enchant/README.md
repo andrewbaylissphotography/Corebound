@@ -1,4 +1,4 @@
-# CoreBound Enchanting
+# Corebound Enchanting
 
 ![Minecraft](https://img.shields.io/badge/Minecraft%20Java-1.21--26.3-62B47A?logo=minecraft&logoColor=white)
 ![Datapack](https://img.shields.io/badge/Type-Datapack-blue)
@@ -12,8 +12,8 @@ Magnetic automatically pulls nearby dropped items and experience orbs toward the
 
 When a player is holding an item enchanted with Magnetic in their main hand:
 
-Dropped items within 8 blocks (configuable) are pulled to the player.
-Experience orbs within 8 blocks (configuable) are pulled to the player.
+Dropped items within 8 blocks (configurable) are pulled to the player.
+Experience orbs within 8 blocks (configurable) are pulled to the player.
 The effect works automatically every tick.
 
 Magnetic can be applied to items in Minecraft's #minecraft:enchantable/durability item category.
