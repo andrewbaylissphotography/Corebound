@@ -1,14 +1,16 @@
 {
     "pack": {
-        "description": {
-            "text": "Corebound:Recycling",
-            "color": "gold"
-        },
-        "min_format": [
-            101,
-            1
+        "description": [
+            {
+                "text": "CoreBound:Recycling",
+                "color": "gold"
+            },
+            {
+                "text": "\n26.1 to 26.3",
+                "color": "yellow"
+            }
         ],
+        "min_format": [101, 1],
         "max_format": 121
-    },
-    "required_resourcepack": "corebound_rp"
+    }
 }

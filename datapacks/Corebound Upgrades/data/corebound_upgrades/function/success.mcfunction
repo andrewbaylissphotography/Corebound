@@ -1,2 +1,0 @@
-tellraw @a [{"text": "[Corebound: Upgrades] ", "color": "gold"}, {"text": "Item Upgrades added for ", "color": "yellow"}, {"text": "Gold→Iron", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: Upgrades] ", "color": "gold"}, {"text": "Item Upgrades added for ", "color": "yellow"}, {"text": "Iron→Diamond", "color": "aqua"}]

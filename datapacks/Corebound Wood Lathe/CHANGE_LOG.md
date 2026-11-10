@@ -1,3 +1,5 @@
-## 20261014
+## 2026.11.09
+- stonecutter does not need any recipes unlocked to work. tellraw directs players to add logs in stonecutter.
 
-added stripped logs to recipes
+## 20261014
+- added stripped logs to recipes

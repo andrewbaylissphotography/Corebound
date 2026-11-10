@@ -1,3 +1,6 @@
+## 2026.11.09
+- recipes used to only give on server load. now they give as an inventory changed advancment. suitable for multiplayer.
+
 ## 2026.10.28
 
 - only 1 set of recipes that support 1.21.2 to 26.3. recipes live in the root of 'recipe'

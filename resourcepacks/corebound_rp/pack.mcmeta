@@ -1,13 +1,13 @@
 {
     "pack": {
-        "min_format": 84,
+        "min_format": 69,
         "max_format": [97, 1],
         "description": {
             "text": "Corebound:ResourcePack",
             "color": "gold",
             "extra": [
                 {
-                    "text": "\nhttps://github.com/andrewbaylissphotography/Corebound",
+                    "text": "\n1.21.9 to 26.3",
                     "color": "yellow"
                 }
             ]

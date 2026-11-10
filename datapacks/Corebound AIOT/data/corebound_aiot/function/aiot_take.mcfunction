@@ -8,10 +8,4 @@ recipe take @a corebound_aiot:diamond_aiot
 recipe take @a corebound_aiot:netherite_aiot
 
 
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Wooden", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Stone", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Copper", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Iron", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Golden", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Diamond", "color": "aqua"}]
-tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Netherite", "color": "aqua"}]
+tellraw @a [{"text": "[Corebound: AIOT] ", "color": "gold"}, {"text": "AIOT removed for ", "color": "red"}, {"text": "Wooden, Stone, Copper, Iron, Golden, Diamond, Netherite", "color": "aqua"}]

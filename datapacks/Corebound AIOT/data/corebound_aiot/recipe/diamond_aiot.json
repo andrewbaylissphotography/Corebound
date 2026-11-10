@@ -41,6 +41,5 @@
             "minecraft:max_damage": 6244
         },
         "count": 1
-    },
-    "show_notification": true
+    }
 }

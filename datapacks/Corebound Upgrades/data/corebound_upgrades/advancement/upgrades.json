@@ -1,0 +1,8 @@
+{
+    "criteria": {
+        "inventory_changed": { "trigger": "minecraft:inventory_changed" }
+    },
+    "rewards": {
+        "function": "corebound_upgrades:v1_21_2_adv"
+    }
+}

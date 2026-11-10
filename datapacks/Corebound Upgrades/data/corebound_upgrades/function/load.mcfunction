@@ -1,2 +1,0 @@
-function corebound_upgrades:v1_21_2
-function corebound_upgrades:success

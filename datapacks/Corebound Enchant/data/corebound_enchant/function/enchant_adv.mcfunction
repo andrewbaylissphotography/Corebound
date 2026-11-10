@@ -1,0 +1,1 @@
+tellraw @s [{"text": "[Corebound: Enchant] ", "color": "gold"},{"text": "New Enchantment: ", "color": "yellow"},{"text": "Magnetic", "color": "aqua"}]
