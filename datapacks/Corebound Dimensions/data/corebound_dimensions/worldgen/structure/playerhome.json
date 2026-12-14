@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:jigsaw",
+  "biomes": [
+    "corebound_dimensions:pid1",
+    "corebound_dimensions:pid2",
+    "corebound_dimensions:pid3",
+    "corebound_dimensions:pid4",
+    "corebound_dimensions:pid5"
+  ],
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none",
+  "start_pool": "corebound_dimensions:playerhome",
+  "size": 1,
+  "start_height": {
+    "absolute": 64
+  },
+  "max_distance_from_center": 80,
+  "use_expansion_hack": false
+}

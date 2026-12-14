@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:overworld",
+    "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+            "biome": "corebound_dimensions:altar",
+            "layers": [{ "height": 64, "block": "minecraft:air" }],
+            "structure_overrides": ["corebound_dimensions:altar"]
+        }
+    }
+}

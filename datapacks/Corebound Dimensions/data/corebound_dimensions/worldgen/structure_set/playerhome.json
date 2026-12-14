@@ -1,0 +1,11 @@
+{
+  "structures": [
+    {
+      "structure": "corebound_dimensions:playerhome",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:dimension_origin"
+  }
+}

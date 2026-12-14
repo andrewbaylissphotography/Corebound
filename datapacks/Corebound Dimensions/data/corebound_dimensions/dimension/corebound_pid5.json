@@ -1,0 +1,11 @@
+{
+    "type": "minecraft:overworld",
+    "generator": {
+        "type": "minecraft:flat",
+        "settings": {
+            "biome": "corebound_dimensions:pid5",
+            "layers": [{ "height": 64, "block": "minecraft:dirt" }],
+            "structure_overrides": ["corebound_dimensions:playerhome"]
+        }
+    }
+}

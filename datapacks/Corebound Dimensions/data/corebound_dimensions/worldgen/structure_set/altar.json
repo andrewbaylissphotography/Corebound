@@ -1,0 +1,11 @@
+{
+  "structures": [
+    {
+      "structure": "corebound_dimensions:altar",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:dimension_origin"
+  }
+}
